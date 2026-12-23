@@ -34,3 +34,11 @@ https://soundcloud.com/connorgallagher_gal/dj-connor-g-mc-ld-mc-tommy-t-learn-to
 ### Marsh Crane - On my cash out
 
 https://www.youtube.com/watch?v=iLURppWozCo
+
+### dreamloader - sweeet
+
+https://soundcloud.com/dreamloader/sweet
+
+### Proc Fiskal - Disease Again
+
+https://www.youtube.com/watch?v=rCTCpJSVzNY
