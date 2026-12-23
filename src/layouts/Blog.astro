@@ -1,0 +1,37 @@
+---
+import Layout from './Layout.astro';
+import type { Post } from '~/posts';
+import '~/styles/blog.css';
+
+export interface Props {
+  post?: Post;
+}
+
+const { post } = Astro.props;
+const blogTitle = 'reid/write';
+const title = post ? `${post.title} — ${blogTitle}` : blogTitle;
+const description = post?.description ?? post?.title ?? 'Blog by Reid';
+---
+
+<Layout title={title} description={description}>
+  <main class="blog">
+    <div class="rule rule-top" aria-hidden="true"></div>
+    {post && (
+      <nav aria-label="Blog">
+        <a href="/blog/">{blogTitle}</a>
+      </nav>
+    )}
+    <article>
+      <header>
+        <h1>{post?.title ?? blogTitle}</h1>
+        {post && (
+          <div><time datetime={post.date}>{post.displayDate}</time>{post.draft && ' · Draft'}</div>
+        )}
+      </header>
+      <div class:list={[post && 'post-body']}>
+        <slot />
+      </div>
+    </article>
+    <div class="rule rule-bottom" aria-hidden="true"></div>
+  </main>
+</Layout>

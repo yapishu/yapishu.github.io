@@ -1,0 +1,71 @@
+.blog {
+  width: min(675px, 100% - 34px);
+  margin: 19px 0 0 clamp(17px, 6vw, 41px);
+  padding-bottom: 26px;
+  overflow-wrap: anywhere;
+}
+
+.blog nav {
+  margin: 1rem;
+  font-size: clamp(1.45rem, 4vw, 2rem);
+  text-shadow: 1px 1px 1px #17378b;
+}
+
+.blog nav a { color: yellow; }
+.blog nav a:hover { text-decoration: underline; }
+.blog nav a:focus-visible { outline-color: white; }
+
+.blog article {
+  --fg-color: #111;
+  --accent-color: #112eac;
+  --bg-color-subtle: #e3e7f5;
+  color: var(--fg-color);
+  background: white;
+  border: 5px ridge #cbd1df;
+  box-shadow: 2px 3px 0 #121c39;
+  padding: clamp(1rem, 5vw, 2.5rem);
+  line-height: 1.55;
+  letter-spacing: normal;
+}
+
+.blog header {
+  padding-bottom: 1em;
+  border-bottom: 1px solid #abb3cc;
+  margin-bottom: 1.2em;
+}
+
+.blog h1, .blog h2, .blog h3 {
+  max-width: none;
+  font-family: inherit;
+  font-weight: normal;
+  line-height: 1.1;
+}
+
+.blog h1 { font-size: clamp(2.25rem, 7vw, 3.5rem); }
+.blog h2 { font-size: 1.6em; }
+.blog h3 { font-size: 1.3em; }
+.blog time, .blog figcaption { color: #444b61; font-size: 0.9em; }
+.blog article a { text-decoration: underline; text-underline-offset: 0.12em; }
+.blog article a:hover { color: #9b163c; }
+.blog article em { color: inherit; }
+.post-list li + li { border-top: 1px dotted #abb3cc; padding-top: 1em; margin-top: 1em; }
+.post-list h2 { margin: 0.1em 0 0.3em; }
+
+.post-body > * + * { margin-top: 1em; }
+.post-body :is(h2, h3, h4) { margin-top: 1.5em; }
+.post-body :is(h2, h3, h4) + * { margin-top: 0.5em; }
+.post-body :is(pre, table) { display: block; overflow-x: auto; }
+.post-body :is(th, td) { padding: 0.2em 0.5em; border: 1px solid #abb3cc; }
+.post-body blockquote:not([class]) {
+  padding-left: 1em;
+  border-left: 3px solid #abb3cc;
+  font: inherit;
+}
+.post-body blockquote:not([class]) p:last-of-type { font: inherit; }
+.media-embed iframe { display: block; width: 100%; border: 0; }
+.media-embed .youtube { aspect-ratio: 16 / 9; min-height: 200px; }
+.media-embed figcaption { text-align: right; }
+
+@media (max-width: 750px) {
+  .blog { margin-inline: auto; }
+}

@@ -1,0 +1,18 @@
+---
+import Blog from '~/layouts/Blog.astro';
+import { posts } from '~/posts';
+---
+
+<Blog>
+  {posts.length === 0 ? <p>No posts yet.</p> : (
+    <ul class="post-list" role="list">
+      {posts.map(({ slug, title, date, displayDate, description, draft }) => (
+        <li>
+          <time datetime={date}>{displayDate}</time>{draft && ' · Draft'}
+          <h2><a href={`/blog/${slug}/`}>{title}</a></h2>
+          {description && <p>{description}</p>}
+        </li>
+      ))}
+    </ul>
+  )}
+</Blog>
